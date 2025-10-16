@@ -1,0 +1,44 @@
+[
+  {
+    "id": "demo-2025-10-16",
+    "label": "10月16日 周四",
+    "greeting": {
+      "period": "Good Evening",
+      "name": "xinJie",
+      "fullDate": "Thursday, October 16th"
+    },
+    "topics": [
+      {
+        "card_title": "Anthropic发布Haiku 4.5，主打极致性价比",
+        "card_summary": "Anthropic 推出最新小型模型 Haiku 4.5，强调速度和成本优势，适合实时产品迭代与多智能体协作。",
+        "key_entities": [
+          "Anthropic",
+          "Haiku 4.5"
+        ],
+        "cover": null,
+        "audio_url": "./assets/audio/placeholder_1.wav"
+      },
+      {
+        "card_title": "AI助力科学突破：预测癌细胞新机制",
+        "card_summary": "Google 与耶鲁团队的 Cell2Sentence 项目在单细胞数据中寻找癌症早期信号，为基础科研带来新工具。",
+        "key_entities": [
+          "Google",
+          "Yale",
+          "Cell2Sentence"
+        ],
+        "cover": null,
+        "audio_url": "./assets/audio/placeholder_2.wav"
+      },
+      {
+        "card_title": "苹果 M5 芯片聚焦端侧 AI",
+        "card_summary": "苹果新一代 M5 芯片强化本地 AI 推理性能，并引发对评测标准的讨论，端侧 AI 竞争升温。",
+        "key_entities": [
+          "Apple",
+          "M5 Chip"
+        ],
+        "cover": null,
+        "audio_url": "./assets/audio/placeholder_3.wav"
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <title>每日 AI Digest</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <section class="greeting-card">
+        <div>
+          <h1 id="greetingTitle">Good Evening</h1>
+          <p id="greetingName">xinJie</p>
+          <p id="greetingDate">Thursday, October 16th</p>
+        </div>
+      </section>
+
+      <section class="day-selector" aria-label="日期选择">
+        <div class="day-selector__list" id="daySelector"></div>
+      </section>
+
+      <main class="topic-list" id="topicList" aria-live="polite"></main>
+
+      <footer class="player-bar">
+        <div class="player-bar__controls">
+          <button class="pill-button pill-button--primary" id="playButton" aria-label="播放全部" disabled>
+            <span class="icon-play"></span>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <audio id="topicAudio" preload="auto" crossorigin="anonymous"></audio>
+    <script src="app.js"></script>
+  </body>
+</html>
